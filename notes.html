@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>📝 講義重點整理（PDF 學習筆記）</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>📝 講義重點整理</h1>
+<p>從 PDF（13 頁投影片）學到的東西 ｜ 圖多字少版</p>
+</header>
+<nav>
+<a href="index.html">✏️ 解答</a>
+<a href="hw1.html">📐 作業一試算</a>
+<a href="notes.html">📝 講義筆記</a>
+<a href="log.html">🖍 對話紀錄</a>
+<a href="https://github.com/u11410024-pog/bouguer-gravity-homework">📁 GitHub</a>
+</nav>
+<main>
+
+<section>
+<h2>🗺️ 講義地圖（一條線看完）</h2>
+<p style="text-align:center;font-size:1.05rem">
+🧮 怎麼測（單擺/複擺/自由落體） → ⚙️ 用什麼測（<b>零長彈簧</b>重力儀） → 🧹 怎麼扣（自由空間＋布蓋改正） → 🗺️ 看什麼圖（FA／BA 異常圖） → 🏔️ 均衡有沒有（root） → 🔁 逆推地下密度（Ax=b） → 🎯 但解不唯一（要加約束）
+</p>
+</section>
+
+<section>
+<h2>⚙️ 零長彈簧（重力儀最重要的機件）</h2>
+<img src="img/spring.svg" alt="零長彈簧力-長度圖" style="width:100%;max-width:640px;display:block;margin:.5rem auto;border:3px solid #2b2b2b;border-radius:20px 200px 16px 190px/190px 16px 200px 20px">
+<ul>
+<li>沒有外力 → 彈簧長度為零；有外力 → 長度＝增加的長度。</li>
+<li>F = k·Δx ∝ m·g ｜ <span class="hl">週期長 → 靈敏度高</span>。</li>
+<li>LaCoste 懸掛（約 45° 斜拉）＋繞製時灌預應力。</li>
+</ul>
+</section>
+
+<section>
+<h2>🧹 兩個改正公式（背起來）</h2>
+<div class="eq">g<sub>FA</sub> = g<sub>OBS</sub> + Δg<sub>F</sub> − g<sub>t</sub>　（自由空間異常：扣緯度、加高程）</div>
+<div class="eq">g<sub>BA</sub> = g<sub>OBS</sub> + Δg<sub>F</sub> − g<sub>T</sub> − Δg<sub>B</sub> + Δg<sub>TC</sub>　（布蓋異常：再扣高程岩層、加地形修正）</div>
+<ul>
+<li>FA 含基準面以上岩層質量 → 拿來探討<span class="hl">均衡（isostasy）</span>。</li>
+<li>BA＝基準面以下側向密度差的總和 → <span class="hl">推求地下密度、描繪構造</span>。</li>
+<li>有限水平圓盤：Δg<sub>B</sub> = 2πGρ ∫₀<sup>h</sup> [1 − y/√(R²+y²)] dy（Turcotte &amp; Schubert, 1983）</li>
+</ul>
+</section>
+
+<section>
+<h2>🏔️ 均衡：山有沒有 root？</h2>
+<table>
+<tr><th></th><th>free-air</th><th>Bouguer</th></tr>
+<tr><td>山＋<b>無</b>補償</td><td>正的平台</td><td>≈ 0</td></tr>
+<tr><td>山＋<b>有</b> root（艾瑞）</td><td>邊緣高、中間低</td><td><span class="hl">大幅為負</span></td></tr>
+</table>
+<p>台灣圖：山區 free-air 正、布蓋負 → 看兩張圖的差就知有沒有均衡。</p>
+</section>
+
+<section>
+<h2>🔁 逆推三維地下密度</h2>
+<div class="eq">A x = b ｜ minimize ‖b − A xᵢ‖₂（最小平方法，反覆疊代）</div>
+<ul>
+<li>x＝各格點密度，b＝觀測異常，A＝幾何效應。</li>
+<li>讓理論值與觀測值的差越來越小 → 最終模型。</li>
+</ul>
+</section>
+
+<section>
+<h2>📏 分層剩餘異常：深度看波長</h2>
+<div class="eq">λ<sub>c</sub> ≥ 3 Z<sub>s</sub>　（截止波長 ≥ 3 × 異常來源最大深度）</div>
+<p>Jung (1961)：曲線波長越短 → 源越淺；Z<sub>s</sub> = 10 km 時 λ<sub>c</sub> ≥ 30 km。</p>
+</section>
+
+<section>
+<h2>🎯 非唯一性：擬合得好 ≠ 模型正確</h2>
+<img src="img/non-uniqueness.svg" alt="非唯一性" style="width:100%;max-width:600px;display:block;margin:.5rem auto;border:3px solid #2b2b2b;border-radius:16px 190px 14px 180px/180px 14px 190px 16px">
+<ul>
+<li>質量差相同（Δρ×體積）→ <span class="hl">兩顆不同的球，曲線一模一樣</span>。</li>
+<li>要靠：鑽井基盤深度、岩心密度、地質常識、磁力資料。</li>
+</ul>
+</section>
+
+<section>
+<h2>✅ 考試速記（5 條）</h2>
+<ol>
+<li>測重力三法：單擺、複擺、自由落體。</li>
+<li>零長彈簧：F = kL，週期長、靈敏度高。</li>
+<li>FA 探均衡；BA 看密度分佈。</li>
+<li>λ<sub>c</sub> ≥ 3Z<sub>s</sub>：波長定深度。</li>
+<li>非唯一性 → 擬合好 ≠ 模型對，需額外約束。</li>
+</ol>
+</section>
+
+</main>
+<footer>講義筆記 ｜ 由 Opencode 整理 ｜ <a href="index.html">回首頁</a></footer>
+<script>
+(function(){var secs=document.querySelectorAll('section');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.06});secs.forEach(function(s){s.classList.add('reveal');io.observe(s);});}})();
+</script>
+</body>
+</html>
