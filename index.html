@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地球物理作業：零長彈簧與布蓋重力異常</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>地球物理作業：零長彈簧與布蓋重力異常</h1>
+<p>作業 1 解答 ｜ 作業 2：以 AI（Opencode）查證並製作 GitHub Pages 網頁</p>
+</header>
+<nav>
+<a href="index.html">作業 1 解答</a>
+<a href="log.html">AI 完整對話紀錄</a>
+<a href="https://github.com/u11410024-pog/bouguer-gravity-homework">GitHub 原始碼</a>
+</nav>
+<main>
+
+<section>
+<h2>作業 1 ｜ 問題一：零長彈簧是什麼？設計目的是什麼？原理是什麼？</h2>
+
+<h3>一、零長彈簧（Zero-length Spring）是什麼？</h3>
+<p>零長彈簧是一種「等效初始（自由）長度為零」的精密彈簧。一般彈簧遵循虎克定律</p>
+<div class="eq">F = k (L − L₀)　（L₀ 為自由長度，力與「伸長量」成正比）</div>
+<p>而零長彈簧的力與彈簧<b>總長度</b>成正比，力—長度直線的延長線通過原點：</p>
+<div class="eq">F = k · L　（等效 L₀ = 0）</div>
+<p>實體金屬彈簧當然不可能真的縮成 0 公分，因此製造上會在密排並圈的螺旋彈簧中<b>預先灌入張力（initial tension）</b>，使自由狀態的長度比物理長度還短（呈「負長度」），再於上下端各接一段細金屬線；組合後的<b>有效長度</b>即為零。此概念由 Lucien LaCoste 於 1932 年提出，是 LaCoste &amp; Romberg 重力儀的核心元件。</p>
+
+<h3>二、設計的目的是什麼？</h3>
+<ol>
+<li><b>大幅提高量測靈敏度（最核心的目的）</b>：重力儀的靈敏度與懸掛系統自然週期的平方成正比（δx = T²δg / 4π²）。零長彈簧讓重力力矩與彈簧力矩在任意角度幾乎完全平衡，系統自然週期趨近無限長，因此極微小的重力變化（可達 10⁻⁶ g 量級，約 0.01 mGal 以下）就能產生可觀的位移。</li>
+<li><b>以緊湊的體積達成超長週期</b>：一般線性彈簧要延長週期，只能用又長又軟的彈簧，儀器會變得笨重且易受雜訊影響；零長彈簧靠「力矩幾何設計」而非實體長度達成同樣效果，使重力儀能做得小而可攜帶（野測、船載、航空）。</li>
+<li><b>線性與長期穩定</b>：靈敏度不依賴微弱的輔助彈簧，校準因子只由槓桿與測微螺絲決定，不易隨時間改變，不需頻繁校準；對調平誤差的敏感度也較低。</li>
+<li><b>降低動態干擾與交叉耦合</b>：零長彈簧懸掛對橫向（縱向／橫向）振動不敏感，適合在船載、空載等晃動環境下維持量測可靠度。</li>
+</ol>
+
+<h3>三、原理是什麼？</h3>
+<p><b>1. 力—長度關係</b>：如上，F = k·L，力與總長度成正比（而非伸長量）。</p>
+<p><b>2. 力矩平衡推導（LaCoste 懸掛系統）</b>：設擺臂長 b、質量 m、彈簧自由長度 n、彈簧常數 k。重力力矩與彈簧力矩分別為</p>
+<div class="eq">T<sub>g</sub> = W d sin θ<br>T<sub>s</sub> = −k (r − n) · s，經正弦定律化簡得 T<sub>s</sub> = k n s − k a b sin θ<br>總力矩 T<sub>o</sub> = T<sub>g</sub> + T<sub>s</sub> = k n s + (W d − k a b) sin θ</div>
+<p>若 <b>n = 0（零長彈簧）</b>且 <b>W d = k a b</b>，則總力矩對<b>所有</b>角度 θ 皆為 0——重力力矩與彈簧力矩永遠互相抵銷，系統理論上具有<b>無限長的自然週期</b>。此時最小的重力變化都會造成很大的位移，這就是靈敏度極高的原因。</p>
+<p><b>3. 靈敏度與週期的關係</b>：對質量—彈簧系統，T = 2π√(M/k)，而位移靈敏度</p>
+<div class="eq">δx = (T² / 4π²) · δg</div>
+<p>週期越長越靈敏；零長彈簧正是在不增加實體尺寸的前提下，把週期推向極限的手段。</p>
+<p><b>4. 實際操作採零點法（null method）</b>：量測時並不去讀擺臂位移，而是轉動高精度測微螺絲，透過槓桿施加一個已知的小力把擺臂調回讀數線，再把螺絲讀值換算成 Δg。這樣彈簧係數隨時間的老化漂移就不會直接影響讀值（儀器可達約 0.01 mGal 的精度）。</p>
+
+<div class="note"><b>補充對比：</b>一般彈簧的力—長度線不通過原點；零長彈簧則是把這條線「設計」成指向原點。它並非真的沒有長度，而是用預應力讓「等效自由長度」為零。</div>
+</section>
+
+<section>
+<h2>作業 1 ｜ 問題二：布蓋重力異常中，為什麼背斜是正的？為什麼斷層上盤是正的？</h2>
+
+<h3>背景：布蓋重力異常代表什麼？</h3>
+<p>觀測重力依序經過緯度改正（扣除正常重力場）、自由空間改正（高度影響）、地形改正與布蓋平板改正（扣除測點下方假設 2.67 g/cm³ 的無限平板）之後，剩下的殘餘值就是<b>布蓋重力異常 Δg<sub>B</sub></b>。它只反映測點下方<b>地下密度分佈相對標準的質量多寡</b>：</p>
+<ul>
+<li><b>正異常（+）</b>：質量過剩——淺部有密度較高的岩石（或低密度層變薄）。</li>
+<li><b>負異常（−）</b>：質量不足——淺部有密度較低的岩石（或高密度層變深、變厚）。</li>
+</ul>
+
+<h3>（1）為什麼背斜通常是正異常？</h3>
+<ol>
+<li><b>構造抬升造成質量過剩</b>：背斜把深部較緻密的地層（碳酸鹽岩、變質岩、結晶基盤等）向上拱起，使高密度岩石更接近地表；同一深度處，背斜軸下方的岩柱比兩側向斜（仍被厚層低密度沉積物覆蓋）更重，因此出現正異常。</li>
+<li><b>密度隨深度（壓實作用）增加</b>：沉積物越深、越古老，壓實程度越高、孔隙度越低，密度越大。背斜核心是被抬升上來的「老而緻密」地層，取代了原本空間中「新而疏鬆」的低密度地層，淨效應就是質量增加。</li>
+<li><b>應用</b>：正因如此，布蓋異常圖常被直接當作「偽構造圖（pseudo-structure map）」使用——布蓋高值區往往對應基盤隆起、背斜等構造高。</li>
+</ol>
+<div class="note"><b>例外：</b>若背斜核部是低密度岩體（鹽丘／鹽背斜約 2.1–2.2 g/cm³、頁岩、破碎帶、花崗岩），背斜反而會呈現<b>負</b>異常。所以正確說法是「背斜<b>通常</b>為正」，取決於兩側與核心的密度對比。</div>
+
+<h3>（2）為什麼斷層上盤通常是正異常？</h3>
+<ol>
+<li><b>上盤相對被抬升</b>：在逆斷層／衝斷層中，上盤（hanging wall）沿斷面向上移動，把較老、較緻密的岩石帶到較淺處；下盤相對下降，仍被較厚的低密度沉積層覆蓋。比較同一深度面，上盤下方質量過剩，故布蓋值較高（正）。</li>
+<li><b>低密度覆蓋層變薄</b>：上盤抬升後遭受侵蝕，低密度的上覆沉積層變薄甚至被侵蝕掉，高密度岩石更接近觀測點，進一步增強正異常。</li>
+<li><b>觀測特徵</b>：跨過斷層時，布蓋異常會出現<b>明顯的梯度帶（等值線密集的陡變）</b>，梯度最大處大致對應斷層面在地表的投影；上盤一側值高、下一側值低。這也是用重力資料定位斷層的主要依據。</li>
+</ol>
+<div class="note"><b>例外：</b>若上盤是低密度岩體（鹽、頁岩、強烈風化破碎帶）或下盤為高密度岩體，正負會反過來。正負永遠由「兩盤的密度對比 + 高密度層的深度」決定，而非斷層本身。</div>
+
+<h3>綜合對照表</h3>
+<table>
+<tr><th>構造</th><th>為何是正異常</th><th>關鍵條件</th><th>可能反例</th></tr>
+<tr><td>背斜</td><td>深部高密度地層被拱起、壓實老地層取代低密度新地層</td><td>核心岩層密度 &gt; 兩側</td><td>鹽背斜、頁岩核心 → 負</td></tr>
+<tr><td>斷層上盤</td><td>上盤抬升使高密度岩石變淺、低密度覆蓋層變薄</td><td>上盤密度 &gt; 下盤（或高密度層較淺）</td><td>上盤為低密度岩體 → 負</td></tr>
+</table>
+
+<h3>與你剖面試算（P–P'）的對照</h3>
+<p>在你的 Excel 剖面試算中可以看到同樣的規律：<b>密度差 Δρ 為正</b>的異常體（如 Δρ = +2.00、+2.50 g/cm³ 的球）在計算曲線與觀測曲線上都對應<b>正的重力峰</b>；密度差為負的體（如 Δρ = −0.60）則對應<b>負的凹陷／階梯</b>。斷層造成的「階梯狀」異常，其高低差的正負同樣由兩側密度差 Δρ 的符號決定——這正是「質量過剩 → 正異常、質量不足 → 負異常」最直接的驗證。</p>
+</section>
+
+<section>
+<h2>作業 2 ｜ AI 應用與成果</h2>
+<p>本作業依要求使用 AI 協助查找答案並製作為 GitHub Pages 網頁：</p>
+<ul>
+<li><span class="tag">Opencode</span>實際執行查證、撰寫解答並建置本網頁（<a href="log.html">完整對話紀錄</a>）。</li>
+<li><span class="tag">ChatGPT</span><span class="tag">Gemini</span><span class="tag">Antigravity</span>無法由本程式直接存取（無可用 API／連接器，且依指示不再另行詢問），對話紀錄頁面已附上可直接複製的提問 Prompt 與占位區，供補充張貼。</li>
+</ul>
+<p>👉 <a href="log.html"><b>點此查看 AI 完整對話紀錄</b></a></p>
+</section>
+
+<section>
+<h2>參考資料</h2>
+<ol>
+<li>SEG Wiki, <i>Zero-length spring</i> — https://wiki.seg.org/wiki/Dictionary:Zero-length_spring</li>
+<li>LaCoste &amp; Romberg Gravity Meter Manual（Design / Physics of the Sensor 章節）</li>
+<li>Lucien LaCoste 生平與零長彈簧由來（UT Physics History）— https://www.utphysicshistory.net/LucienLaCoste.html</li>
+<li>R. D. Peters, <i>The Physics of the Zero-Length Spring of Geoscience</i>, Mercer University</li>
+<li>Univ. of Alberta, <i>Geophysics 325/224：Measuring devices &amp; Interpretation of gravity data</i></li>
+<li>AAPG Wiki, <i>Interpreting gravity measurements</i> — https://wiki.aapg.org/Interpreting_gravity_measurements</li>
+<li>國立科學工藝博物館數位典藏：重力儀（零長彈簧）文物說明</li>
+<li>講義投影片（你的 PDF：零長彈簧、台灣自由空間與布蓋異常圖、非唯一性等章節）</li>
+</ol>
+</section>
+
+</main>
+<footer>地球物理作業網頁 ｜ 由 Opencode 建置 ｜ 2026-12-21 ｜ <a href="https://github.com/u11410024-pog/bouguer-gravity-homework">GitHub Repo</a></footer>
+</body>
+</html>
