@@ -16,9 +16,11 @@
 <p>作業 1 解答 ｜ 作業 2：以 AI（Opencode）查證並製作 GitHub Pages 網頁</p>
 </header>
 <nav>
-<a href="index.html">✏️ 作業 1 解答</a>
-<a href="log.html">🖍 AI 對話紀錄</a>
-<a href="https://github.com/u11410024-pog/bouguer-gravity-homework">📁 GitHub 原始碼</a>
+<a href="index.html">✏️ 解答</a>
+<a href="hw1.html">📐 作業一試算</a>
+<a href="notes.html">📝 講義筆記</a>
+<a href="log.html">🖍 對話紀錄</a>
+<a href="https://github.com/u11410024-pog/bouguer-gravity-homework">📁 GitHub</a>
 </nav>
 <main>
 
@@ -31,6 +33,7 @@
 <p>而零長彈簧的力與彈簧<b>總長度</b>成正比，力—長度直線的延長線通過原點：</p>
 <div class="eq">F = k · L　（等效 L₀ = 0）</div>
 <p>實體金屬彈簧當然不可能真的縮成 0 公分，因此製造上會在密排並圈的螺旋彈簧中<span class="hl">預先灌入張力（initial tension）</span>，使自由狀態的長度比物理長度還短（呈「負長度」），再於上下端各接一段細金屬線；組合後的<span class="hl">有效長度即為零</span>。此概念由 Lucien LaCoste 於 1932 年提出，是 LaCoste &amp; Romberg 重力儀的核心元件。</p>
+<img src="img/spring.svg" alt="零長彈簧力-長度圖" style="width:100%;max-width:640px;display:block;margin:.7rem auto;border:3px solid #2b2b2b;border-radius:20px 200px 16px 190px/190px 16px 200px 20px">
 
 <h3>二、設計的目的是什麼？</h3>
 <ol>
@@ -64,6 +67,7 @@
 </ul>
 
 <h3>（1）為什麼背斜通常是正異常？</h3>
+<img src="img/anticline.svg" alt="背斜正異常" style="width:100%;max-width:640px;display:block;margin:.5rem auto;border:3px solid #2b2b2b;border-radius:16px 190px 14px 180px/180px 14px 190px 16px">
 <ol>
 <li><b>構造抬升造成質量過剩</b>：背斜把深部較緻密的地層（碳酸鹽岩、變質岩、結晶基盤等）向上拱起，使高密度岩石更接近地表；同一深度處，背斜軸下方的岩柱比兩側向斜（仍被厚層低密度沉積物覆蓋）更重，因此出現正異常。</li>
 <li><b>密度隨深度（壓實作用）增加</b>：沉積物越深、越古老，壓實程度越高、孔隙度越低，密度越大。背斜核心是被抬升上來的「老而緻密」地層，取代了原本空間中「新而疏鬆」的低密度地層，<span class="hl">淨效應就是質量增加</span>。</li>
@@ -72,6 +76,7 @@
 <div class="note"><b>例外：</b>若背斜核部是低密度岩體（鹽丘／鹽背斜約 2.1–2.2 g/cm³、頁岩、破碎帶、花崗岩），背斜反而會呈現<b>負</b>異常。所以正確說法是「背斜<b>通常</b>為正」，取決於兩側與核心的密度對比。</div>
 
 <h3>（2）為什麼斷層上盤通常是正異常？</h3>
+<img src="img/fault.svg" alt="斷層上盤正異常" style="width:100%;max-width:640px;display:block;margin:.5rem auto;border:3px solid #2b2b2b;border-radius:16px 190px 14px 180px/180px 14px 190px 16px">
 <ol>
 <li><b>上盤相對被抬升</b>：在逆斷層／衝斷層中，上盤（hanging wall）沿斷面向上移動，把較老、較緻密的岩石帶到較淺處；下盤相對下降，仍被較厚的低密度沉積層覆蓋。比較同一深度面，<span class="hl">上盤下方質量過剩</span>，故布蓋值較高（正）。</li>
 <li><b>低密度覆蓋層變薄</b>：上盤抬升後遭受侵蝕，低密度的上覆沉積層變薄甚至被侵蝕掉，高密度岩石更接近觀測點，進一步增強正異常。</li>
@@ -88,6 +93,7 @@
 
 <h3>與你剖面試算（P–P'）的對照</h3>
 <p>在你的 Excel 剖面試算中可以看到同樣的規律：<b>密度差 Δρ 為正</b>的異常體（如 Δρ = +2.00、+2.50 g/cm³ 的球）在計算曲線與觀測曲線上都對應<b>正的重力峰</b>；密度差為負的體（如 Δρ = −0.60）則對應<b>負的凹陷／階梯</b>。斷層造成的「階梯狀」異常，其高低差的正負同樣由兩側密度差 Δρ 的符號決定——這正是<span class="hl">「質量過剩 → 正異常、質量不足 → 負異常」</span>最直接的驗證。</p>
+<p>👉 更多請看 <a href="hw1.html"><b>作業一：兩條線 fit 試算</b></a> 與 <a href="notes.html"><b>講義重點整理</b></a>。</p>
 </section>
 
 <section>
@@ -117,19 +123,16 @@
 </main>
 <footer>地球物理作業網頁 ｜ 由 Opencode 建置 ｜ 2026-12-21 ｜ <a href="https://github.com/u11410024-pog/bouguer-gravity-homework">GitHub Repo</a></footer>
 <script>
-
 (function(){
 var bar=document.createElement('div');bar.id='progress';document.body.appendChild(bar);
 function onScroll(){var h=document.documentElement;var max=(h.scrollHeight-h.clientHeight)||1;bar.style.width=Math.min(100,h.scrollTop/max*100)+'%';}
 window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-
 var tb=document.createElement('div');tb.className='toolbar';
 tb.innerHTML='<button id="btnMark" title="切換螢光筆畫重點">🖍 畫重點</button><button id="btnH" title="標題螢光筆">🖊 標題塗色</button><button id="btnTop" title="回到最上面">📌 回頂端</button>';
 document.body.appendChild(tb);
 document.getElementById('btnMark').onclick=function(){document.body.classList.toggle('marked');};
 document.getElementById('btnH').onclick=function(){document.body.classList.toggle('marked-h');};
 document.getElementById('btnTop').onclick=function(){window.scrollTo({top:0,behavior:'smooth'});};
-
 var secs=document.querySelectorAll('section');
 for(var i=0;i<secs.length;i++){secs[i].classList.add('reveal');}
 if('IntersectionObserver' in window){
@@ -137,7 +140,6 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 for(var j=0;j<secs.length;j++){io.observe(secs[j]);}
 }else{for(var k=0;k<secs.length;k++){secs[k].classList.add('in');}}
 })();
-
 </script>
 </body>
 </html>
