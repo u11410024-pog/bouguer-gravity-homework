@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作業一：剖面 P–P' 重磁試算（兩條線 fit）</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>作業一：剖面 P–P' 重磁試算</h1>
+<p>斷層＋異常體填一次，同時算重力與磁力 ｜ 目標：觀測線與計算線要 fit</p>
+</header>
+<nav>
+<a href="index.html">✏️ 作業 1 解答</a>
+<a href="hw1.html">📐 作業一試算</a>
+<a href="log.html">🖍 AI 對話紀錄</a>
+<a href="https://github.com/u11410024-pog/bouguer-gravity-homework">📁 GitHub</a>
+</nav>
+<main>
+
+<section>
+<h2>📐 怎麼 fit 兩條線</h2>
+<img src="img/profile-fit.svg" alt="觀測與計算曲線擬合示意" style="width:100%;max-width:660px;display:block;margin:.6rem auto;border:3px solid #2b2b2b;border-radius:20px 200px 16px 190px/190px 16px 200px 20px;box-shadow:4px 5px 0 rgba(0,0,0,.12)">
+<ul>
+<li>🔵 観測線 ＝ 🔴 計算線，<span class="hl">疊在一起就對了</span>（目前 RMS ≈ 0.60 mGal）。</li>
+<li>公式選用：斷層階梯 <b>2G = 13.35</b>、水平圓柱 <b>2πG = 41.94</b>、球 <b>(4/3)πG = 27.96</b>。</li>
+</ul>
+</section>
+
+<section>
+<h2>🧩 我的心得</h2>
+<table>
+<tr><th>誰</th><th>決定什麼</th><th>圖</th></tr>
+<tr><td><b>斷層</b></td><td>整體<span class="hl">走向／階梯</span>（哪邊高哪邊低）</td><td><img src="img/fault.svg" alt="斷層階梯" style="width:100%;border:2px solid #2b2b2b;border-radius:12px"></td></tr>
+<tr><td><b>球體／圓狀體</b></td><td>局部的<span class="hl">凸起與凹下</span>（峰和谷）</td><td><img src="img/anticline.svg" alt="球體凸起" style="width:100%;border:2px solid #2b2b2b;border-radius:12px"></td></tr>
+</table>
+<div class="note"><b>所以可能有多種狀況</b>——斷層與球體的參數可互相搭配出相似曲線（見講義「非唯一性」）：<img src="img/non-uniqueness.svg" alt="非唯一性" style="width:100%;max-width:520px;display:block;margin-top:.5rem;border:2px solid #2b2b2b;border-radius:12px"></div>
+<p>👉 同一組曲線背後可能有多組模型，<span class="hl">擬合得好 ≠ 模型正確</span>，要靠鑽井、岩心密度、地質常識再約束。</p>
+</section>
+
+</main>
+<footer>作業一 ｜ 由 Opencode 建置 ｜ <a href="index.html">回首頁</a></footer>
+<script>
+(function(){var secs=document.querySelectorAll('section');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.06});secs.forEach(function(s){s.classList.add('reveal');io.observe(s);});}})();
+</script>
+</body>
+</html>
