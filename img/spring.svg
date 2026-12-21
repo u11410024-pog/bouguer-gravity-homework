@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="KaiTi,DFKai-SB,cursive">
+<rect width="640" height="360" fill="#fffef9"/>
+<g stroke="#2b2b2b" stroke-width="2.5" fill="none">
+<path d="M90 300 H600"/><path d="M90 300 V40"/>
+<path d="M600 300 l-10 -6 M600 300 l-10 6"/><path d="M90 40 l-6 10 M90 40 l6 10"/>
+</g>
+<text x="596" y="325" font-size="16" fill="#2b2b2b">長度 L</text>
+<text x="55" y="45" font-size="16" fill="#2b2b2b">力 F</text>
+<line x1="230" y1="300" x2="560" y2="70" stroke="#d64545" stroke-width="3.5"/>
+<line x1="90" y1="300" x2="560" y2="60" stroke="#3b6fd4" stroke-width="3.5"/>
+<line x1="90" y1="300" x2="230" y2="300" stroke="#d64545" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="230" cy="300" r="5" fill="#d64545"/>
+<circle cx="90" cy="300" r="6" fill="#3b6fd4"/>
+<text x="222" y="325" font-size="15" fill="#d64545">L₀</text>
+<text x="330" y="120" font-size="18" fill="#d64545">一般彈簧：F = k(L−L₀)</text>
+<text x="180" y="205" font-size="18" fill="#3b6fd4">零長彈簧：F = k·L</text>
+<text x="120" y="270" font-size="14" fill="#3b6fd4">← 延長線穿過原點</text>
+<text x="330" y="150" font-size="14" fill="#d64545">力—長度線不通過原點</text>
+</svg>

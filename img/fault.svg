@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="KaiTi,DFKai-SB,cursive">
+<rect width="640" height="430" fill="#fffef9"/>
+<rect x="40" y="30" width="560" height="170" fill="#fdf3d0" stroke="#2b2b2b" stroke-width="2.5"/>
+<path d="M40 120 L300 90 L300 200 L40 200 Z" fill="#7fbf7f" stroke="#2b2b2b" stroke-width="2.5"/>
+<path d="M40 155 L300 130 L300 200 L40 200 Z" fill="#2e8b57" stroke="#2b2b2b" stroke-width="2.5"/>
+<path d="M340 165 L600 165 L600 200 L340 200 Z" fill="#7fbf7f" stroke="#2b2b2b" stroke-width="2.5"/>
+<path d="M340 185 L600 185 L600 200 L340 200 Z" fill="#2e8b57" stroke="#2b2b2b" stroke-width="2.5"/>
+<path d="M300 75 L345 200" stroke="#d64545" stroke-width="4"/>
+<text x="255" y="65" font-size="16" fill="#2b2b2b">上盤（抬升）</text>
+<text x="470" y="145" font-size="16" fill="#2b2b2b">下盤（下降）</text>
+<text x="318" y="222" font-size="14" fill="#d64545" text-anchor="middle">斷層面</text>
+<text x="405" y="110" font-size="14" fill="#555">低密度層厚</text>
+<text x="120" y="112" font-size="14" fill="#123">高密度層淺</text>
+<path d="M60 265 L300 262 L345 345 L580 348" fill="none" stroke="#3b6fd4" stroke-width="4"/>
+<line x1="60" y1="395" x2="580" y2="395" stroke="#2b2b2b" stroke-width="2.5"/>
+<text x="560" y="420" font-size="14" fill="#2b2b2b">位置</text>
+<text x="55" y="258" font-size="15" fill="#3b6fd4">Δg</text>
+<path d="M322 275 V335" stroke="#999" stroke-width="2" stroke-dasharray="5 5"/>
+<ellipse cx="170" cy="245" rx="70" ry="24" fill="#ffe97a" opacity=".75"/>
+<text x="135" y="252" font-size="17" fill="#2b2b2b">高（正）</text>
+<text x="445" y="330" font-size="17" fill="#2b2b2b">低</text>
+<text x="330" y="375" font-size="14" fill="#d64545">↑ 梯度最大處＝斷層位置</text>
+</svg>

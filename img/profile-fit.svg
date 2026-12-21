@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" font-family="KaiTi,DFKai-SB,cursive">
+<rect width="660" height="400" fill="#fffef9"/>
+<line x1="70" y1="330" x2="630" y2="330" stroke="#2b2b2b" stroke-width="2.5"/>
+<line x1="70" y1="330" x2="70" y2="40" stroke="#2b2b2b" stroke-width="2.5"/>
+<text x="590" y="355" font-size="14" fill="#2b2b2b">距離 P→P' (km)</text>
+<text x="35" y="45" font-size="14" fill="#2b2b2b">mGal</text>
+<path d="M70 250 C 130 245 150 95 200 95 C 245 95 255 175 300 195 C 350 215 380 235 430 275 C 480 310 540 325 630 295" fill="none" stroke="#3b6fd4" stroke-width="4"/>
+<path d="M70 253 C 130 248 152 99 200 99 C 246 99 256 178 300 198 C 350 218 382 238 430 278 C 480 313 542 328 630 298" fill="none" stroke="#d64545" stroke-width="3" stroke-dasharray="9 7"/>
+<circle cx="200" cy="95" r="6" fill="#3b6fd4"/><circle cx="300" cy="195" r="6" fill="#3b6fd4"/><circle cx="430" cy="275" r="6" fill="#3b6fd4"/>
+<g font-size="13" fill="#2b2b2b">
+<path d="M175 330 l10 -14 l10 14 z" fill="#2e8b57"/><text x="168" y="352">斷層①</text>
+<path d="M470 330 l10 -14 l10 14 z" fill="#2e8b57"/><text x="463" y="352">斷層③</text>
+</g>
+<g stroke="#e08a00" stroke-width="2.5" fill="#ffe97a">
+<circle cx="200" cy="150" r="16"/><circle cx="300" cy="235" r="16"/><circle cx="585" cy="300" r="16"/>
+</g>
+<text x="186" y="156" font-size="14">球</text><text x="286" y="241" font-size="14">球</text><text x="571" y="306" font-size="14">球</text>
+<g font-size="15">
+<rect x="400" y="50" width="22" height="5" fill="#3b6fd4"/><text x="430" y="58" fill="#2b2b2b">觀測</text>
+<rect x="490" y="50" width="22" height="5" fill="#d64545"/><text x="520" y="58" fill="#2b2b2b">計算</text>
+</g>
+<text x="70" y="385" font-size="15" fill="#d64545">兩條線要 fit：凸起/凹下＝球體，階梯走向＝斷層</text>
+</svg>

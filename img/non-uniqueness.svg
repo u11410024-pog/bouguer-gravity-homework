@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="KaiTi,DFKai-SB,cursive">
+<rect width="640" height="330" fill="#fffef9"/>
+<rect x="40" y="40" width="240" height="200" fill="#f6e7c6" stroke="#2b2b2b" stroke-width="2.5"/>
+<circle cx="160" cy="140" r="70" fill="none" stroke="#2b2b2b" stroke-width="3.5"/>
+<circle cx="160" cy="140" r="45" fill="#f2b23c" stroke="#e08a00" stroke-width="3"/>
+<text x="90" y="265" font-size="14" fill="#2b2b2b">模型1：R=1.0、Δρ=0.3</text>
+<text x="90" y="288" font-size="14" fill="#e08a00">模型2：R=0.79、Δρ=0.6</text>
+<path d="M330 240 C 380 238 400 75 460 75 C 520 75 545 238 600 240" fill="none" stroke="#3b6fd4" stroke-width="4"/>
+<path d="M330 243 C 380 241 402 79 460 79 C 520 79 546 241 600 243" fill="none" stroke="#d64545" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="330" y1="255" x2="600" y2="255" stroke="#2b2b2b" stroke-width="2.5"/>
+<text x="360" y="290" font-size="16" fill="#2b2b2b">地表重力完全相同！</text>
+<text x="345" y="55" font-size="15" fill="#3b6fd4">質量差 = Δρ × 體積 相同</text>
+</svg>
