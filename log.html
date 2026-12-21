@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI 完整對話紀錄 ｜ 地球物理作業</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,15 +16,16 @@
 <p>地球物理作業 ｜ 使用 AI：Opencode（本紀錄）＋ ChatGPT / Gemini / Antigravity（占位補充區）</p>
 </header>
 <nav>
-<a href="index.html">作業 1 解答</a>
-<a href="log.html">AI 完整對話紀錄</a>
-<a href="https://github.com/u11410024-pog/bouguer-gravity-homework">GitHub 原始碼</a>
+<a href="index.html">✏️ 作業 1 解答</a>
+<a href="log.html">🖍 AI 對話紀錄</a>
+<a href="https://github.com/u11410024-pog/bouguer-gravity-homework">📁 GitHub 原始碼</a>
 </nav>
 <main>
 
 <section>
 <h2>紀錄說明</h2>
 <p>本頁收錄本次作業中與 AI（<b>Opencode</b>）的完整對話：使用者訊息為原文重現，AI 回應為完整內容；過程中執行的工具步驟以時間線列表附於其後，以供查核。對話日期：2026-12-21。</p>
+<div class="note">小提示：按右上（手機為下方）的 <b>🖍 畫重點</b> 可切換螢光筆，<b>🖊 標題塗色</b> 可幫標題上色，捲動時上方還會有紅筆進度條喔！</div>
 </section>
 
 <section>
@@ -67,20 +72,36 @@
 </div>
 
 <div class="msg ai">
-<div class="who">Opencode（回應 3，即本次執行）</div>
+<div class="who">Opencode（回應 3）</div>
 <p>依指示不再詢問其他 AI，改由自己完成全部工作：</p>
 <ol>
 <li>確認 GitHub 授權已成功（帳號 <code>u11410024-pog</code>）；</li>
 <li>建立公開儲存庫 <code>bouguer-gravity-homework</code>；</li>
 <li>撰寫解答網頁 <code>index.html</code>（問題一：零長彈簧的定義／設計目的／原理推導；問題二：布蓋異常中背斜與斷層上盤為正的成因、例外與對照表，並連結使用者的剖面試算）；</li>
-<li>建立本對話紀錄頁 <code>log.html</code> 與樣式 <code style="background:#eef2f1">style.css</code>；</li>
+<li>建立本對話紀錄頁 <code>log.html</code> 與樣式 <code>style.css</code>；</li>
 <li>發佈 <b>GitHub Pages</b> 並回傳網頁連結。</li>
 </ol>
+</div>
+
+<div class="msg user">
+<div class="who">使用者（訊息 4）</div>
+<p>「風格手寫互動風」</p>
+</div>
+
+<div class="msg ai">
+<div class="who">Opencode（回應 4）</div>
+<p>將全站改為<b>手寫互動風</b>：</p>
+<ul>
+<li>格線筆記本紙背景＋紅色頁邊線、手繪感不規則邊框與陰影；</li>
+<li>楷書手寫字體（LXGW 文楷＋Caveat 手寫英數）；</li>
+<li>便利貼便條、螢光筆畫重點、紅筆批改式引用框；</li>
+<li>互動功能：右側工具列（🖍 畫重點／🖊 標題塗色／📌 回頂端）、紅筆捲動進度條、區塊捲動進場動畫、表格與對話卡懸停效果。</li>
+</ul>
 </div>
 </section>
 
 <section>
-<h2>二、工具執行時間線（查證與建置過程）</h2>
+<h2>二、工具執行時間線（查核用）</h2>
 <ol class="timeline">
 <li>檢查本機環境：無 <code>git</code>、無 <code>gh</code> CLI → 改用 Composio GitHub 連線。</li>
 <li>向 Composio 搜尋可用工具：找到 GitHub（建 repo／上傳檔案／啟用 Pages）與 Serper 網路搜尋。</li>
@@ -92,6 +113,7 @@
 <li>提交 <code>index.html</code> 與 <code>style.css</code>（作業 1 解答）。</li>
 <li>提交 <code>log.html</code>（本對話紀錄）。</li>
 <li>啟用 GitHub Pages（main 分支根目錄）並驗證上線。</li>
+<li>依使用者要求改版為「手寫互動風」並重新部署。</li>
 </ol>
 </section>
 
@@ -119,5 +141,28 @@
 
 </main>
 <footer>地球物理作業網頁 ｜ 由 Opencode 建置 ｜ 2026-12-21 ｜ <a href="index.html">返回解答首頁</a></footer>
+<script>
+
+(function(){
+var bar=document.createElement('div');bar.id='progress';document.body.appendChild(bar);
+function onScroll(){var h=document.documentElement;var max=(h.scrollHeight-h.clientHeight)||1;bar.style.width=Math.min(100,h.scrollTop/max*100)+'%';}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+var tb=document.createElement('div');tb.className='toolbar';
+tb.innerHTML='<button id="btnMark" title="切換螢光筆畫重點">🖍 畫重點</button><button id="btnH" title="標題螢光筆">🖊 標題塗色</button><button id="btnTop" title="回到最上面">📌 回頂端</button>';
+document.body.appendChild(tb);
+document.getElementById('btnMark').onclick=function(){document.body.classList.toggle('marked');};
+document.getElementById('btnH').onclick=function(){document.body.classList.toggle('marked-h');};
+document.getElementById('btnTop').onclick=function(){window.scrollTo({top:0,behavior:'smooth'});};
+
+var secs=document.querySelectorAll('section');
+for(var i=0;i<secs.length;i++){secs[i].classList.add('reveal');}
+if('IntersectionObserver' in window){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.06});
+for(var j=0;j<secs.length;j++){io.observe(secs[j]);}
+}else{for(var k=0;k<secs.length;k++){secs[k].classList.add('in');}}
+})();
+
+</script>
 </body>
 </html>
